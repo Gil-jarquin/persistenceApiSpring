@@ -1,2 +1,2 @@
 # persistenceApiSpring
-comunicacion de SQL con Spring Boot y Kafka | Back End
+Comunicación de SQL con Spring Boot y Kafka | Back End
